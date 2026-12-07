@@ -1,6 +1,6 @@
 <!-- 1. Hero Header: Konnichiwa >.< (こんにちは) + I am Piyush + Looping Pixel Hat & Jolly Roger Flag -->
 <p align="center">
-  <img src="./assets/piyush-signature.svg" width="860" alt="Konnichiwa >.< (こんにちは) - I am Piyush with animated pixel Straw Hat and Jolly Roger flag"/>
+  <img src="./assets/pcoder31.svg" width="860" alt="Konnichiwa >.< (こんにちは) - I am Piyush with animated pixel Straw Hat and Jolly Roger flag"/>
 </p>
 
 <!-- 2. Subtitle -->
@@ -10,23 +10,28 @@
 
 <br/>
 
-<!-- 3. One Piece Banner with P-Coder31 inside at the bottom -->
+<!-- 3. Your One Piece Banner -->
 <p align="center">
-  <img src="./assets/banner-with-name.svg" width="100%" alt="One Piece Banner - P-Coder31"/>
+  <img src="./assets/one-piece-banner.png" width="100%" alt="One Piece Banner"/>
 </p>
+
+<!-- 4. Unique Typewriter Username: P-Coder31 -->
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=52&duration=2500&pause=1200&color=F4C430&center=true&vCenter=true&width=720&height=85&lines=P-Coder31" alt="P-Coder31"/>
+</h2>
 
 <p align="center">
   <i>Setting sail towards the Grand Line of Software Engineering ⚓</i>
 </p>
 
-<!-- Fixed One Piece Crew Badge -->
+<!-- One Piece Crew Badge -->
 <p align="center">
   <img src="https://img.shields.io/badge/CREW-STRAW%20HAT%20PIRATES-F4C430?style=for-the-badge&labelColor=101827" alt="Straw Hat Pirates Crew"/>
 </p>
 
 ---
 
-<!-- 4. Unified One Piece Themed Tech Stack -->
+<!-- 5. Unified One Piece Themed Tech Stack -->
 <h2 align="center">🏴‍☠️ MY GRAND LINE TECH CREW ⚔️</h2>
 
 <table align="center">
@@ -77,7 +82,7 @@
 
 ---
 
-<!-- 5. Connect With Me -->
+<!-- 6. Connect With Me -->
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <p align="center">
@@ -88,7 +93,7 @@
 
 ---
 
-<!-- 6. Closing Footer matching the Top Big Typography -->
+<!-- 7. Closing Footer matching the Top Big Typography -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=42&duration=1&pause=999999&color=E2E8F0&center=true&vCenter=true&width=820&height=75&lines=Sayonara!+(%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89)" alt="Sayonara! (さようなら)"/>
 </p>
