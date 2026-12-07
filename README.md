@@ -1,38 +1,32 @@
-# Konnichiwa >.<! (こんにちは)
-
+<!-- Top Wave Banner (matches your reference screenshot aesthetic) -->
 <p align="center">
-  <img src="assets/strawhat-flag.png" width="65" alt="Straw Hat Pirates Flag"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f242d,50:6e7681,100:9ca3af&height=140&section=header" width="100%" />
 </p>
 
-<h1 align="center">
-  <img src="assets/luffy-hat.png" width="55" alt="Luffy's Straw Hat"/>
-  Piyush Kumar
-  <img src="assets/luffy-hat.png" width="55" alt="Luffy's Straw Hat"/>
-</h1>
-
-<h3 align="center">
-  Full Stack Developer | CSE Student | One Piece Fan
-</h3>
-
+<!-- Animated Header: Konnichiwa! こんにちは + I am Piyush (ピユシュ) + Looping Pixel Hat & Flag -->
 <p align="center">
-  <img src="assets/one-piece-banner.png" width="100%" alt="One Piece Banner"/>
+  <img src="./assets/piyush-signature.svg" width="860" alt="Konnichiwa! I am Piyush with animated pixel Straw Hat and Jolly Roger flag"/>
 </p>
 
+<!-- Clean Centered Subtitle (matching reference font & spacing) -->
 <p align="center">
-  <img src="assets/piyush-signature.svg" width="100%" alt="Animated Piyush signature with pixel straw hat and pirate flag"/>
+  Full Stack Developer &bull; CSE (AI &amp; ML) Student &bull; One Piece Fan
+</p>
+
+<!-- Clean Dark Action Buttons (matching reference screenshot) -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/piyush-k-tech/">
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/P-coder31">
+    <img src="https://img.shields.io/badge/P--CODER31-000000?style=for-the-badge&logo=github&logoColor=F4C430" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/CREW-ONE%20PIECE-F4C430?style=for-the-badge&labelColor=000000" alt="Crew One Piece"/>
 </p>
 
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=48&duration=2500&pause=1200&color=F5C66B&center=true&vCenter=true&width=600&height=80&lines=P-Coder31" alt="P-Coder31"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=44&duration=2500&pause=1200&color=F5C66B&center=true&vCenter=true&width=600&height=70&lines=P-Coder31;Setting+sail+towards+the+Grand+Line+%E2%9A%93" alt="P-Coder31"/>
 </h2>
-
-<p align="center">
-  <i>Setting sail towards the Grand Line of Software Engineering ⚓</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/CREW-OF-ONE_PIECE-F4C430?style=for-the-badge&labelColor=101827"/>
-</p>
 
 ---
 
@@ -83,22 +77,10 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
-<p>
+  <br/><br/>
   <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-</p>
-
----
-
-<h2 align="center">🌐 CONNECT WITH ME</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/piyush-k-tech/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
 </p>
 
 ---
@@ -110,11 +92,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/strawhat-flag.png" width="65" alt="Straw Hat Pirates Flag"/>
+  <b>THANK YOU FOR VISITING MY PROFILE!</b>
 </p>
 
 <p align="center">
-  <b>THANK YOU FOR VISITING MY PROFILE!</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,50:6e7681,100:1f242d&height=100&section=footer" width="100%" />
 </p>
-<!--
-**P-coder31/P-Coder31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
