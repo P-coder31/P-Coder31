@@ -69,7 +69,7 @@
       50%      { transform: rotate(1.2deg) skewY(-1.2deg); }
     }
 
-    /* Line 1 characters: "Konnichiwa &gt;.&lt; (こんにちは)" (0.15s .. 1.95s, 0.075s per char) */
+    /* Line 1 characters: "Konnichiwa &gt;.&lt; !! (こんにちは)" (0.15s .. 1.95s, 0.075s per char) */
     .l1-c1  { animation-delay: 0.150s; }
     .l1-c2  { animation-delay: 0.225s; }
     .l1-c3  { animation-delay: 0.300s; }
