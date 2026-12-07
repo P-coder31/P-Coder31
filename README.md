@@ -1,11 +1,11 @@
 <!-- 1. Hero Header: Compact Typewriter Greeting + Straw Hat & Jolly Roger Flag -->
 <p align="center">
-  <img src="./assets/pcoder31.svg" width="860" alt="Konnichiwa >.< !! (こんにちは) - I am Piyush"/>
+  <img src="./assets/pcoder31.svg" width="860" alt="Konnichiwa >.< (こんにちは) - I am Piyush"/>
 </p>
 
 <!-- 2. Subtitle -->
 <p align="center">
-  Developer &nbsp;·&nbsp; Student &nbsp;·&nbsp; Otaku
+  Full Stack Developer &nbsp;·&nbsp; Otaku &nbsp;·&nbsp; CSE Student
 </p>
 
 <br/>
@@ -33,18 +33,22 @@
 
 ---
 
-<!-- 4. Straw Hat Crew Stickers & Tech Stack -->
-<p align="center">
-  <img src="./assets/crew-stickers.svg" width="100%" alt="Luffy, Zoro, Nami, Usopp, Sanji, Chopper, Robin, Franky, Brook, and Jinbe Pixel Stickers"/>
-</p>
-
+<!-- 4. Straw Hat Crew Tech Stack (2 Crew Members per Category) -->
 <table align="center">
   <tr>
     <td align="center" width="50%">
+      <img src="./assets/crew-luffy.svg" width="52" height="52" alt="Luffy"/>
+      &nbsp;&nbsp;
+      <img src="./assets/crew-zoro.svg" width="52" height="52" alt="Zoro"/>
+      <br/>
       <b>Programming Languages</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css" alt="Python, C, JavaScript, TypeScript, HTML5, CSS3"/>
     </td>
     <td align="center" width="50%">
+      <img src="./assets/crew-franky.svg" width="52" height="52" alt="Franky"/>
+      &nbsp;&nbsp;
+      <img src="./assets/crew-usopp.svg" width="52" height="52" alt="Usopp"/>
+      <br/>
       <b>Frameworks &amp; Libraries</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Next.js, React, Tailwind CSS"/><br/><br/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
@@ -55,10 +59,18 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <img src="./assets/crew-nami.svg" width="52" height="52" alt="Nami"/>
+      &nbsp;&nbsp;
+      <img src="./assets/crew-jinbe.svg" width="52" height="52" alt="Jinbe"/>
+      <br/>
       <b>Databases</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" alt="PostgreSQL, SQLite, Supabase"/>
     </td>
     <td align="center" width="50%">
+      <img src="./assets/crew-chopper.svg" width="52" height="52" alt="Chopper"/>
+      &nbsp;&nbsp;
+      <img src="./assets/crew-brook.svg" width="52" height="52" alt="Brook"/>
+      <br/>
       <b>AI &amp; APIs</b><br/><br/>
       <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API"/>
       <img src="https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google GenAI SDK"/><br/><br/>
@@ -68,6 +80,10 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <img src="./assets/crew-robin.svg" width="52" height="52" alt="Robin"/>
+      &nbsp;&nbsp;
+      <img src="./assets/crew-sanji.svg" width="52" height="52" alt="Sanji"/>
+      <br/>
       <b>Visualization &amp; Graphics</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js"/><br/><br/>
       <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
@@ -75,6 +91,10 @@
       <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=black" alt="Motion"/>
     </td>
     <td align="center" width="50%">
+      <img src="./assets/crew-zoro.svg" width="52" height="52" alt="Zoro"/>
+      &nbsp;&nbsp;
+      <img src="./assets/crew-usopp.svg" width="52" height="52" alt="Usopp"/>
+      <br/>
       <b>Testing &amp; Development</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman"/><br/><br/>
       <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge" alt="Uvicorn"/>
