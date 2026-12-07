@@ -1,20 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 155" width="880" height="155">
-  <defs>
-    
-    <mask id="type-line-1">
-      <rect x="20" y="14" width="0" height="46" fill="#ffffff">
-        <animate attributeName="width" from="0" to="560" dur="1.7s" begin="0.15s; loopCycle.begin+0.15s" fill="freeze" calcMode="discrete" />
-      </rect>
-    </mask>
-
-    
-    <mask id="type-line-2">
-      <rect x="20" y="70" width="0" height="48" fill="#ffffff">
-        <animate attributeName="width" from="0" to="360" dur="1.4s" begin="1.95s; loopCycle.begin+1.95s" fill="freeze" calcMode="discrete" />
-      </rect>
-    </mask>
-  </defs>
-
   <style>
     .mono-line {
       font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
@@ -23,42 +7,55 @@
       fill: #e6edf3;
       letter-spacing: 1px;
     }
+
+    /* True character-by-character typing reveal on a 7.8s master loop */
+    .ch {
+      opacity: 0;
+      animation: charType 7.8s steps(1, end) infinite;
+    }
+    @keyframes charType {
+      0%        { opacity: 0; }
+      1%        { opacity: 1; }
+      87%       { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+
     .cursor {
       fill: #F4C430;
-      animation: blink 1s step-end infinite;
+      animation: blink 0.9s step-end infinite;
     }
     @keyframes blink {
       0%, 100% { opacity: 1; }
       50% { opacity: 0; }
     }
 
-    /* Flag builds right from the start of the 7.5s loop */
+    /* Flag builds right from the start of the loop */
     .flag-px {
       opacity: 0;
       transform-box: fill-box;
       transform-origin: center;
-      animation: flagLoop 7.5s steps(1, end) infinite;
+      animation: flagLoop 7.8s steps(1, end) infinite;
     }
     @keyframes flagLoop {
       0%        { opacity: 0; transform: scale(0.3); }
       1.5%      { opacity: 1; transform: scale(1); }
-      86%       { opacity: 1; transform: scale(1); }
-      89%, 100% { opacity: 0; transform: scale(0.3); }
+      87%       { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.3); }
     }
 
-    /* Hat waits until typing reaches 'h' (~3.05s = 40.6% of 7.5s), then builds block-by-block */
+    /* Hat waits until typing reaches 'h' in Piyush (~3.15s = 40.4% of 7.8s) */
     .hat-px {
       opacity: 0;
       transform-box: fill-box;
       transform-origin: center;
-      animation: hatLoop 7.5s steps(1, end) infinite;
+      animation: hatLoop 7.8s steps(1, end) infinite;
     }
     @keyframes hatLoop {
       0%        { opacity: 0; transform: scale(0.3); }
-      40.5%     { opacity: 0; transform: scale(0.3); }
-      42.0%     { opacity: 1; transform: scale(1); }
-      86%       { opacity: 1; transform: scale(1); }
-      89%, 100% { opacity: 0; transform: scale(0.3); }
+      40.3%     { opacity: 0; transform: scale(0.3); }
+      41.8%     { opacity: 1; transform: scale(1); }
+      87%       { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.3); }
     }
 
     /* Gentle breeze wave on the Jolly Roger flag */
@@ -71,6 +68,43 @@
       0%, 100% { transform: rotate(0deg) skewY(0deg); }
       50%      { transform: rotate(1.2deg) skewY(-1.2deg); }
     }
+
+    /* Line 1 characters: "Konnichiwa &gt;.&lt; (こんにちは)" (0.15s .. 1.95s, 0.075s per char) */
+    .l1-c1  { animation-delay: 0.150s; }
+    .l1-c2  { animation-delay: 0.225s; }
+    .l1-c3  { animation-delay: 0.300s; }
+    .l1-c4  { animation-delay: 0.375s; }
+    .l1-c5  { animation-delay: 0.450s; }
+    .l1-c6  { animation-delay: 0.525s; }
+    .l1-c7  { animation-delay: 0.600s; }
+    .l1-c8  { animation-delay: 0.675s; }
+    .l1-c9  { animation-delay: 0.750s; }
+    .l1-c10 { animation-delay: 0.825s; }
+    .l1-c11 { animation-delay: 0.900s; }
+    .l1-c12 { animation-delay: 0.975s; }
+    .l1-c13 { animation-delay: 1.050s; }
+    .l1-c14 { animation-delay: 1.125s; }
+    .l1-c15 { animation-delay: 1.200s; }
+    .l1-c16 { animation-delay: 1.275s; }
+    .l1-c17 { animation-delay: 1.350s; }
+    .l1-c18 { animation-delay: 1.425s; }
+    .l1-c19 { animation-delay: 1.500s; }
+    .l1-c20 { animation-delay: 1.575s; }
+    .l1-c21 { animation-delay: 1.650s; }
+    .l1-c22 { animation-delay: 1.725s; }
+
+    /* Line 2 characters: "I am Piyush" (2.15s .. 3.15s, 0.09s per char; 'h' appears at 3.15s) */
+    .l2-c1  { animation-delay: 2.15s; }
+    .l2-c2  { animation-delay: 2.24s; }
+    .l2-c3  { animation-delay: 2.33s; }
+    .l2-c4  { animation-delay: 2.42s; }
+    .l2-c5  { animation-delay: 2.51s; }
+    .l2-c6  { animation-delay: 2.60s; }
+    .l2-c7  { animation-delay: 2.69s; }
+    .l2-c8  { animation-delay: 2.78s; }
+    .l2-c9  { animation-delay: 2.87s; }
+    .l2-c10 { animation-delay: 2.96s; }
+    .l2-c11 { animation-delay: 3.15s; }
 
     /* Flag stagger from the very start */
     .f1  { animation-delay: 0.05s; }
@@ -88,31 +122,30 @@
     .f13 { animation-delay: 1.13s; }
     .f14 { animation-delay: 1.22s; }
 
-    /* Hat stagger once typing hits 'h' */
+    /* Hat stagger starting right when 'h' types out at 3.15s */
     .h1  { animation-delay: 0.00s; }
-    .h2  { animation-delay: 0.08s; }
-    .h3  { animation-delay: 0.16s; }
-    .h4  { animation-delay: 0.24s; }
-    .h5  { animation-delay: 0.32s; }
-    .h6  { animation-delay: 0.40s; }
-    .h7  { animation-delay: 0.48s; }
-    .h8  { animation-delay: 0.56s; }
-    .h9  { animation-delay: 0.64s; }
-    .h10 { animation-delay: 0.72s; }
-    .h11 { animation-delay: 0.80s; }
-    .h12 { animation-delay: 0.88s; }
+    .h2  { animation-delay: 0.07s; }
+    .h3  { animation-delay: 0.14s; }
+    .h4  { animation-delay: 0.21s; }
+    .h5  { animation-delay: 0.28s; }
+    .h6  { animation-delay: 0.35s; }
+    .h7  { animation-delay: 0.42s; }
+    .h8  { animation-delay: 0.49s; }
+    .h9  { animation-delay: 0.56s; }
+    .h10 { animation-delay: 0.63s; }
+    .h11 { animation-delay: 0.70s; }
+    .h12 { animation-delay: 0.77s; }
   </style>
 
   
-  <rect x="0" y="0" width="1" height="1" fill="none">
-    <animate id="loopCycle" attributeName="x" from="0" to="0" dur="7.5s" repeatCount="indefinite" />
-  </rect>
+  <text x="28" y="46" class="mono-line">
+    <tspan class="ch l1-c1">K</tspan><tspan class="ch l1-c2">o</tspan><tspan class="ch l1-c3">n</tspan><tspan class="ch l1-c4">n</tspan><tspan class="ch l1-c5">i</tspan><tspan class="ch l1-c6">c</tspan><tspan class="ch l1-c7">h</tspan><tspan class="ch l1-c8">i</tspan><tspan class="ch l1-c9">w</tspan><tspan class="ch l1-c10">a</tspan><tspan class="ch l1-c11"> </tspan><tspan class="ch l1-c12">&gt;</tspan><tspan class="ch l1-c13">.</tspan><tspan class="ch l1-c14">&lt;</tspan><tspan class="ch l1-c15"> </tspan><tspan class="ch l1-c16">(</tspan><tspan class="ch l1-c17">こ</tspan><tspan class="ch l1-c18">ん</tspan><tspan class="ch l1-c19">に</tspan><tspan class="ch l1-c20">ち</tspan><tspan class="ch l1-c21">は</tspan><tspan class="ch l1-c22">)</tspan>
+  </text>
 
   
-  <text x="28" y="46" class="mono-line" mask="url(#type-line-1)">Konnichiwa &gt;.&lt; (こんにちは)</text>
-
-  
-  <text x="28" y="102" class="mono-line" mask="url(#type-line-2)">I am Piyush</text>
+  <text x="28" y="102" class="mono-line">
+    <tspan class="ch l2-c1">I</tspan><tspan class="ch l2-c2"> </tspan><tspan class="ch l2-c3">a</tspan><tspan class="ch l2-c4">m</tspan><tspan class="ch l2-c5"> </tspan><tspan class="ch l2-c6">P</tspan><tspan class="ch l2-c7">i</tspan><tspan class="ch l2-c8">y</tspan><tspan class="ch l2-c9">u</tspan><tspan class="ch l2-c10">s</tspan><tspan class="ch l2-c11">h</tspan>
+  </text>
 
   
   <rect x="234" y="80" width="8" height="26" rx="1.5" class="cursor" />
