@@ -1,91 +1,102 @@
-<!-- Top Wave Banner (matches your reference screenshot aesthetic) -->
+<!-- 1. Hero Header: Konnichiwa >.< (こんにちは) + I am Piyush + Looping Pixel Hat & Jolly Roger Flag -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f242d,50:6e7681,100:9ca3af&height=140&section=header" width="100%" />
+  <img src="./assets/piyush-signature.svg" width="860" alt="Konnichiwa >.< (こんにちは) - I am Piyush with animated pixel Straw Hat and Jolly Roger flag"/>
 </p>
 
-<!-- Animated Header: Konnichiwa! こんにちは + I am Piyush (ピユシュ) + Looping Pixel Hat & Flag -->
+<!-- 2. Subtitle -->
+<h3 align="center">
+  Full Stack Developer &nbsp;|&nbsp; Otaku &nbsp;|&nbsp; CSE Student
+</h3>
+
+<br/>
+
+<!-- 3. Your Downloaded One Piece Banner -->
 <p align="center">
-  <img src="./assets/piyush-signature.svg" width="860" alt="Konnichiwa! I am Piyush with animated pixel Straw Hat and Jolly Roger flag"/>
+  <img src="./assets/one-piece-banner.png" width="100%" alt="One Piece Banner"/>
 </p>
 
-<!-- Clean Centered Subtitle (matching reference font & spacing) -->
-<p align="center">
-  Full Stack Developer &bull; CSE (AI &amp; ML) Student &bull; One Piece Fan
-</p>
-
-<!-- Clean Dark Action Buttons (matching reference screenshot) -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/piyush-k-tech/">
-    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/P-coder31">
-    <img src="https://img.shields.io/badge/P--CODER31-000000?style=for-the-badge&logo=github&logoColor=F4C430" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/CREW-ONE%20PIECE-F4C430?style=for-the-badge&labelColor=000000" alt="Crew One Piece"/>
-</p>
-
+<!-- 4. Unique Typewriter Username: P-Coder31 -->
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=44&duration=2500&pause=1200&color=F5C66B&center=true&vCenter=true&width=600&height=70&lines=P-Coder31;Setting+sail+towards+the+Grand+Line+%E2%9A%93" alt="P-Coder31"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=52&duration=2500&pause=1200&color=F4C430&center=true&vCenter=true&width=600&height=80&lines=P-Coder31" alt="P-Coder31"/>
 </h2>
 
----
-
-<h2 align="center">⚔️ MY TECH CREW</h2>
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css" />
+<p align="center">
+  <i>Setting sail towards the Grand Line of Software Engineering ⚓</i>
 </p>
 
-### ⚙️ Frameworks & Libraries
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" />
-</p>
-
-### 🤖 AI & APIs
-
-<p>
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_GenAI-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
-</p>
-
-### 📊 Visualization & Graphics
-
-<p>
-  <img src="https://skillicons.dev/icons?i=threejs" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Folium-77B829?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=black"/>
-</p>
-
-### 🛠️ Testing & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<!-- Fixed One Piece Crew Badge (No 404!) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/CREW-STRAW%20HAT%20PIRATES-F4C430?style=for-the-badge&labelColor=101827" alt="Straw Hat Pirates Crew"/>
 </p>
 
 ---
 
-<h1 align="center">Sayonara! (さようなら)</h1>
+<!-- 5. Unified One Piece Themed Tech Stack -->
+<h2 align="center">🏴‍☠️ MY GRAND LINE TECH CREW ⚔️</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <b>🗡️ Programming Languages (Haki)</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css" alt="Python, C, JavaScript, TypeScript, HTML5, CSS3"/>
+    </td>
+    <td align="center" width="50%">
+      <b>⚓ Frameworks &amp; Libraries (Shipwright)</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Next.js, React, Tailwind CSS"/><br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>🧭 Databases (Log Pose)</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" alt="PostgreSQL, SQLite, Supabase"/>
+    </td>
+    <td align="center" width="50%">
+      <b>🍎 AI &amp; APIs (Devil Fruits)</b><br/><br/>
+      <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white"/><br/><br/>
+      <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>🗺️ Visualization &amp; Graphics (Navigator)</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js"/><br/><br/>
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Folium-77B829?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=black"/>
+    </td>
+    <td align="center" width="50%">
+      <b>🛠️ Testing &amp; Development (Sniper &amp; Arsenal)</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman"/><br/><br/>
+      <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- 6. Connect With Me -->
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/piyush-k-tech/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
+
+<!-- 7. Closing Footer matching the Top Big Typography -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=42&duration=1&pause=999999&color=E2E8F0&center=true&vCenter=true&width=820&height=75&lines=Sayonara!+(%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89)" alt="Sayonara! (さようなら)"/>
+</p>
 
 <p align="center">
   <i>Until our next adventure on the Grand Line! 🏴‍☠️</i>
@@ -93,8 +104,4 @@
 
 <p align="center">
   <b>THANK YOU FOR VISITING MY PROFILE!</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9ca3af,50:6e7681,100:1f242d&height=100&section=footer" width="100%" />
 </p>
