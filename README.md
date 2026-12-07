@@ -1,11 +1,11 @@
 <!-- 1. Hero Header: Compact Typewriter Greeting + Straw Hat & Jolly Roger Flag -->
 <p align="center">
-  <img src="./assets/pcoder31.svg" width="760" alt="Konnichiwa >.< (こんにちは) - I am Piyush"/>
+  <img src="./assets/pcoder31.svg" width="860" alt="Konnichiwa >.< !! (こんにちは) - I am Piyush"/>
 </p>
 
 <!-- 2. Subtitle -->
 <p align="center">
-  Full Stack Developer &nbsp;·&nbsp; Otaku &nbsp;·&nbsp; CSE Student
+  Developer &nbsp;·&nbsp; Student &nbsp;·&nbsp; Otaku
 </p>
 
 <br/>
@@ -23,7 +23,7 @@
 </div>
 
 <p align="center">
-  <i>Setting sail towards the Grand Line of Software Engineering ⚓</i>
+  <i>Setting sail towards the Grand Line of Software Engineering</i>
 </p>
 
 <!-- Straw Hat Pirates Crew Badge -->
@@ -33,17 +33,19 @@
 
 ---
 
-<!-- 4. One Piece Straw Hat Crew Tech Stack -->
-<h2 align="center">🏴‍☠️ STRAW HAT TECH CREW ⚔️</h2>
+<!-- 4. Straw Hat Crew Stickers & Tech Stack -->
+<p align="center">
+  <img src="./assets/crew-stickers.svg" width="100%" alt="Luffy, Zoro, Nami, Usopp, Sanji, Chopper, Robin, Franky, Brook, and Jinbe Pixel Stickers"/>
+</p>
 
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <b>⚔️ Zoro · Programming Languages (Three-Sword Style)</b><br/><br/>
+      <b>Programming Languages</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=python,c,js,ts,html,css" alt="Python, C, JavaScript, TypeScript, HTML5, CSS3"/>
     </td>
     <td align="center" width="50%">
-      <b>🔨 Franky · Frameworks &amp; Libraries (Super Shipwright)</b><br/><br/>
+      <b>Frameworks &amp; Libraries</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Next.js, React, Tailwind CSS"/><br/><br/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
@@ -53,11 +55,11 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>🍊 Nami · Databases (Grand Line Log Pose)</b><br/><br/>
+      <b>Databases</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" alt="PostgreSQL, SQLite, Supabase"/>
     </td>
     <td align="center" width="50%">
-      <b>🍖 Luffy &amp; Chopper · AI &amp; APIs (Devil Fruit &amp; Rumble)</b><br/><br/>
+      <b>AI &amp; APIs</b><br/><br/>
       <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API"/>
       <img src="https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google GenAI SDK"/><br/><br/>
       <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" alt="REST APIs"/>
@@ -66,14 +68,14 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <b>📚 Robin &amp; Brook · Visualization &amp; Graphics (Poneglyph &amp; Soul)</b><br/><br/>
+      <b>Visualization &amp; Graphics</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js"/><br/><br/>
       <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
       <img src="https://img.shields.io/badge/Folium-77B829?style=for-the-badge" alt="Folium"/>
       <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=black" alt="Motion"/>
     </td>
     <td align="center" width="50%">
-      <b>🍳 Sanji &amp; Usopp · Testing &amp; Dev (All Blue &amp; Sniper)</b><br/><br/>
+      <b>Testing &amp; Development</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman"/><br/><br/>
       <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge" alt="Uvicorn"/>
       <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
@@ -85,8 +87,6 @@
 ---
 
 <!-- 5. Connect With Me -->
-<h2 align="center">🌐 CONNECT WITH ME</h2>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/piyush-k-tech/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -95,13 +95,13 @@
 
 ---
 
-<!-- 6. Closing Footer matching the Compact Typewriter Scale -->
+<!-- 6. Closing Footer -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=1&pause=999999&color=E6EDF3&center=true&vCenter=true&width=520&height=44&lines=Sayonara!+(%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89)" alt="Sayonara! (さようなら)"/>
 </p>
 
 <p align="center">
-  <i>Until our next adventure on the Grand Line! 🏴‍☠️</i>
+  <i>Until our next adventure on the Grand Line!</i>
 </p>
 
 <p align="center">
