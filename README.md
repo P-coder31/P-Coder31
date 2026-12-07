@@ -1,11 +1,11 @@
 <!-- 1. Hero Header: Compact Typewriter Greeting + Straw Hat & Jolly Roger Flag -->
 <p align="center">
-  <img src="./assets/pcoder31.svg" width="860" alt="Konnichiwa >.< (こんにちは) - I am Piyush"/>
+  <img src="./assets/pcoder31.svg" width="860" alt="Konnichiwa >.< !! (こんにちは) - I am Piyush"/>
 </p>
 
 <!-- 2. Subtitle -->
 <p align="center">
-  Full Stack Developer &nbsp;·&nbsp; Otaku &nbsp;·&nbsp; CSE Student
+  Developer &nbsp;·&nbsp; Student &nbsp;·&nbsp; Otaku
 </p>
 
 <br/>
@@ -125,5 +125,5 @@
 </p>
 
 <p align="center">
-  <b>THANK YOU FOR VISITING MY PROFILE!</b>
+  <b>THANK YOU FOR VISITING MY PROFILE!!</b>
 </p>
