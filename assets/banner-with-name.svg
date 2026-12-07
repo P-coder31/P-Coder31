@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740">
+  <defs>
+    <style>
+      
+      .pirate-title {
+        font-family: 'Pirata One', Georgia, serif;
+        font-size: 74px;
+        fill: #F4C430;
+        letter-spacing: 5px;
+      }
+      .title-shadow {
+        font-family: 'Pirata One', Georgia, serif;
+        font-size: 74px;
+        fill: #090d16;
+        stroke: #090d16;
+        stroke-width: 10px;
+        stroke-linejoin: round;
+        letter-spacing: 5px;
+      }
+    </style>
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="1200" height="740" rx="14" />
+    </clipPath>
+    <linearGradient id="bottom-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d16" stop-opacity="0" />
+      <stop offset="68%" stop-color="#090d16" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.92" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    
+    
+
+    
+    <rect x="0" y="480" width="1200" height="260" fill="url(#bottom-fade)" />
+
+    
+    <text x="600" y="702" text-anchor="middle" class="title-shadow">P-Coder31</text>
+    <text x="600" y="702" text-anchor="middle" class="pirate-title">P-Coder31</text>
+  </g>
+</svg>
