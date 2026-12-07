@@ -117,7 +117,7 @@
 
 <!-- 6. Closing Footer -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=1&pause=999999&color=E6EDF3&center=true&vCenter=true&width=520&height=44&lines=Sayonara!+(%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89)" alt="Sayonara! (さようなら)"/>
+  <img src="./assets/sayonara.svg" width="540" alt="Sayonara! (さようなら)"/>
 </p>
 
 <p align="center">
@@ -125,5 +125,5 @@
 </p>
 
 <p align="center">
-  <b>THANK YOU FOR VISITING MY PROFILE!!</b>
+  <b>THANK YOU FOR VISITING MY PROFILE!</b>
 </p>
