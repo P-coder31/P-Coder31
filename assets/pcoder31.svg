@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 225" width="860" height="225">
+  <style>
+    .greeting {
+      font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
+      font-weight: 500;
+      font-size: 40px;
+      fill: #e2e8f0;
+      letter-spacing: 2px;
+    }
+    .name-line {
+      font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
+      font-weight: 600;
+      font-size: 44px;
+      fill: #ffffff;
+      letter-spacing: 3px;
+    }
+    .jp-sub {
+      fill: #cbd5e1;
+      font-weight: 400;
+    }
+    .cursor {
+      fill: #F4C430;
+      animation: blink 0.9s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Continuous looping pixel block-by-block build */
+    .px {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pixelLoop 4.2s steps(1, end) infinite;
+    }
+    @keyframes pixelLoop {
+      0%        { opacity: 0; transform: scale(0.3); }
+      3%        { opacity: 1; transform: scale(1); }
+      82%       { opacity: 1; transform: scale(1); }
+      85%, 100% { opacity: 0; transform: scale(0.3); }
+    }
+
+    /* Gentle breeze wave on the Jolly Roger flag */
+    .flag-wave {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: wave 2.6s ease-in-out infinite;
+    }
+    @keyframes wave {
+      0%, 100% { transform: rotate(0deg) skewY(0deg); }
+      50%      { transform: rotate(1.2deg) skewY(-1.2deg); }
+    }
+
+    /* Staggered build waves */
+    .w1  { animation-delay: 0.08s; }
+    .w2  { animation-delay: 0.16s; }
+    .w3  { animation-delay: 0.24s; }
+    .w4  { animation-delay: 0.32s; }
+    .w5  { animation-delay: 0.40s; }
+    .w6  { animation-delay: 0.48s; }
+    .w7  { animation-delay: 0.56s; }
+    .w8  { animation-delay: 0.64s; }
+    .w9  { animation-delay: 0.72s; }
+    .w10 { animation-delay: 0.80s; }
+    .w11 { animation-delay: 0.88s; }
+    .w12 { animation-delay: 0.96s; }
+    .w13 { animation-delay: 1.04s; }
+    .w14 { animation-delay: 1.12s; }
+  </style>
+
+  
+  <text x="64" y="92" class="greeting">Konnichiwa ＞.＜! こんにちは</text>
+
+  
+  <text x="64" y="168" class="name-line">
+    I am Piyus<tspan id="h-anchor">h</tspan><tspan class="jp-sub"> (ピユシュ)</tspan>
+  </text>
+
+  
+  <rect x="652" y="132" width="12" height="40" rx="2" class="cursor" />
+
+  
+  <g transform="translate(322, 66) rotate(14, 48, 36)">
+    
+    <rect class="px w1" x="0" y="36" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w1" x="6" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w2" x="12" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w2" x="18" y="36" width="6" height="6" fill="#FFE066" />
+    <rect class="px w3" x="24" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w3" x="30" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w4" x="36" y="36" width="6" height="6" fill="#FFE066" />
+    <rect class="px w4" x="42" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w5" x="48" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w5" x="54" y="36" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w6" x="60" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w6" x="66" y="36" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w7" x="72" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w7" x="78" y="36" width="6" height="6" fill="#F4C430" />
+    <rect class="px w8" x="84" y="36" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w8" x="90" y="36" width="6" height="6" fill="#B88010" />
+
+    
+    <rect class="px w3" x="6" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w4" x="12" y="30" width="6" height="6" fill="#FFE066" />
+    <rect class="px w4" x="18" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w5" x="24" y="30" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w5" x="30" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w6" x="36" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w6" x="42" y="30" width="6" height="6" fill="#FFE066" />
+    <rect class="px w7" x="48" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w7" x="54" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w8" x="60" y="30" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w8" x="66" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w9" x="72" y="30" width="6" height="6" fill="#F4C430" />
+    <rect class="px w9" x="78" y="30" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w9" x="84" y="30" width="6" height="6" fill="#F4C430" />
+
+    
+    <rect class="px w5" x="24" y="24" width="6" height="6" fill="#B5172C" />
+    <rect class="px w6" x="30" y="24" width="6" height="6" fill="#E63946" />
+    <rect class="px w6" x="36" y="24" width="6" height="6" fill="#FF4D5E" />
+    <rect class="px w7" x="42" y="24" width="6" height="6" fill="#E63946" />
+    <rect class="px w8" x="48" y="24" width="6" height="6" fill="#E63946" />
+    <rect class="px w8" x="54" y="24" width="6" height="6" fill="#FF4D5E" />
+    <rect class="px w9" x="60" y="24" width="6" height="6" fill="#E63946" />
+    <rect class="px w10" x="66" y="24" width="6" height="6" fill="#B5172C" />
+
+    
+    <rect class="px w7" x="24" y="18" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w7" x="30" y="18" width="6" height="6" fill="#F4C430" />
+    <rect class="px w8" x="36" y="18" width="6" height="6" fill="#FFE066" />
+    <rect class="px w9" x="42" y="18" width="6" height="6" fill="#F4C430" />
+    <rect class="px w9" x="48" y="18" width="6" height="6" fill="#F4C430" />
+    <rect class="px w10" x="54" y="18" width="6" height="6" fill="#FFE066" />
+    <rect class="px w10" x="60" y="18" width="6" height="6" fill="#F4C430" />
+    <rect class="px w11" x="66" y="18" width="6" height="6" fill="#D49B1A" />
+
+    
+    <rect class="px w9" x="30" y="12" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w10" x="36" y="12" width="6" height="6" fill="#F4C430" />
+    <rect class="px w10" x="42" y="12" width="6" height="6" fill="#FFE066" />
+    <rect class="px w11" x="48" y="12" width="6" height="6" fill="#F4C430" />
+    <rect class="px w11" x="54" y="12" width="6" height="6" fill="#F4C430" />
+    <rect class="px w12" x="60" y="12" width="6" height="6" fill="#D49B1A" />
+
+    
+    <rect class="px w11" x="36" y="6" width="6" height="6" fill="#D49B1A" />
+    <rect class="px w11" x="42" y="6" width="6" height="6" fill="#FFE066" />
+    <rect class="px w12" x="48" y="6" width="6" height="6" fill="#F4C430" />
+    <rect class="px w12" x="54" y="6" width="6" height="6" fill="#D49B1A" />
+  </g>
+
+  
+  <g transform="translate(686, 36)">
+    
+    <rect class="px w1" x="0" y="136" width="8" height="8" fill="#6b7280" />
+    <rect class="px w2" x="0" y="128" width="8" height="8" fill="#9ca3af" />
+    <rect class="px w3" x="0" y="120" width="8" height="8" fill="#d1d5db" />
+    <rect class="px w4" x="0" y="112" width="8" height="8" fill="#9ca3af" />
+    <rect class="px w5" x="0" y="104" width="8" height="8" fill="#d1d5db" />
+    <rect class="px w6" x="0" y="96" width="8" height="8" fill="#9ca3af" />
+    <rect class="px w7" x="0" y="88" width="8" height="8" fill="#d1d5db" />
+    <rect class="px w8" x="0" y="80" width="8" height="8" fill="#9ca3af" />
+    <rect class="px w9" x="0" y="72" width="8" height="8" fill="#d1d5db" />
+    <rect class="px w10" x="0" y="64" width="8" height="8" fill="#9ca3af" />
+    <rect class="px w11" x="0" y="56" width="8" height="8" fill="#d1d5db" />
+    <rect class="px w12" x="0" y="48" width="8" height="8" fill="#9ca3af" />
+    <rect class="px w13" x="0" y="40" width="8" height="8" fill="#d1d5db" />
+    <rect class="px w14" x="0" y="32" width="8" height="8" fill="#fbbf24" />
+
+    
+    <g class="flag-wave" transform="translate(8, 36)">
+      <rect class="px w4" x="0" y="0" width="128" height="96" rx="4" fill="#0d0f17" stroke="#2e344d" stroke-width="2" />
+
+      
+      <rect class="px w8" x="24" y="28" width="8" height="8" rx="2" fill="#f8fafc" />
+      <rect class="px w8" x="32" y="28" width="8" height="8" rx="2" fill="#f8fafc" />
+      <rect class="px w9" x="32" y="36" width="8" height="8" fill="#e2e8f0" />
+      <rect class="px w10" x="40" y="44" width="8" height="8" fill="#f8fafc" />
+      <rect class="px w11" x="48" y="52" width="8" height="8" fill="#e2e8f0" />
+      <rect class="px w12" x="72" y="60" width="8" height="8" fill="#f8fafc" />
+      <rect class="px w13" x="80" y="68" width="8" height="8" fill="#e2e8f0" />
+      <rect class="px w14" x="88" y="76" width="8" height="8" rx="2" fill="#f8fafc" />
+      <rect class="px w14" x="96" y="76" width="8" height="8" rx="2" fill="#f8fafc" />
+
+      <rect class="px w8" x="24" y="76" width="8" height="8" rx="2" fill="#f8fafc" />
+      <rect class="px w8" x="32" y="76" width="8" height="8" rx="2" fill="#f8fafc" />
+      <rect class="px w9" x="32" y="68" width="8" height="8" fill="#e2e8f0" />
+      <rect class="px w10" x="40" y="60" width="8" height="8" fill="#f8fafc" />
+      <rect class="px w12" x="72" y="52" width="8" height="8" fill="#e2e8f0" />
+      <rect class="px w13" x="80" y="44" width="8" height="8" fill="#f8fafc" />
+      <rect class="px w14" x="88" y="36" width="8" height="8" fill="#e2e8f0" />
+      <rect class="px w14" x="88" y="28" width="8" height="8" rx="2" fill="#f8fafc" />
+      <rect class="px w14" x="96" y="28" width="8" height="8" rx="2" fill="#f8fafc" />
+
+      
+      <rect class="px w11" x="52" y="16" width="24" height="6" fill="#F4C430" />
+      <rect class="px w11" x="56" y="22" width="16" height="4" fill="#E63946" />
+      <rect class="px w12" x="44" y="26" width="40" height="5" fill="#F4C430" />
+
+      
+      <rect class="px w12" x="50" y="31" width="28" height="18" fill="#ffffff" />
+      <rect class="px w13" x="54" y="49" width="20" height="7" fill="#e2e8f0" />
+      <rect class="px w14" x="56" y="51" width="3" height="5" fill="#0d0f17" />
+      <rect class="px w14" x="62" y="51" width="3" height="5" fill="#0d0f17" />
+      <rect class="px w14" x="68" y="51" width="3" height="5" fill="#0d0f17" />
+
+      
+      <rect class="px w13" x="53" y="37" width="7" height="7" fill="#0d0f17" />
+      <rect class="px w13" x="68" y="37" width="7" height="7" fill="#0d0f17" />
+      <rect class="px w14" x="63" y="44" width="2" height="4" fill="#0d0f17" />
+    </g>
+  </g>
+</svg>
