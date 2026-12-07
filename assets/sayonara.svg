@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 52" width="540" height="52">
+  <style>
+    .mono-line {
+      font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
+      font-weight: 500;
+      font-size: 26px;
+      fill: #e6edf3;
+      letter-spacing: 1px;
+    }
+
+    /* Character-by-character typing reveal on a 5.5s loop */
+    .ch {
+      opacity: 0;
+      animation: charType 5.5s steps(1, end) infinite;
+    }
+    @keyframes charType {
+      0%        { opacity: 0; }
+      1.5%      { opacity: 1; }
+      84%       { opacity: 1; }
+      88%, 100% { opacity: 0; }
+    }
+
+    .cursor {
+      fill: #F4C430;
+      animation: blink 0.9s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0; }
+    }
+
+    /* "Sayonara! (さようなら)" — 16 characters, 0.09s per char */
+    .c1  { animation-delay: 0.15s; }
+    .c2  { animation-delay: 0.24s; }
+    .c3  { animation-delay: 0.33s; }
+    .c4  { animation-delay: 0.42s; }
+    .c5  { animation-delay: 0.51s; }
+    .c6  { animation-delay: 0.60s; }
+    .c7  { animation-delay: 0.69s; }
+    .c8  { animation-delay: 0.78s; }
+    .c9  { animation-delay: 0.87s; }
+    .c10 { animation-delay: 0.96s; }
+    .c11 { animation-delay: 1.05s; }
+    .c12 { animation-delay: 1.14s; }
+    .c13 { animation-delay: 1.23s; }
+    .c14 { animation-delay: 1.32s; }
+    .c15 { animation-delay: 1.41s; }
+    .c16 { animation-delay: 1.50s; }
+    .c17 { animation-delay: 1.59s; }
+  </style>
+
+  
+  <text x="86" y="34" class="mono-line">
+    <tspan class="ch c1">S</tspan><tspan class="ch c2">a</tspan><tspan class="ch c3">y</tspan><tspan class="ch c4">o</tspan><tspan class="ch c5">n</tspan><tspan class="ch c6">a</tspan><tspan class="ch c7">r</tspan><tspan class="ch c8">a</tspan><tspan class="ch c9">!</tspan><tspan class="ch c10"> </tspan><tspan class="ch c11">(</tspan><tspan class="ch c12">さ</tspan><tspan class="ch c13">よ</tspan><tspan class="ch c14">う</tspan><tspan class="ch c15">な</tspan><tspan class="ch c16">ら</tspan><tspan class="ch c17">)</tspan>
+  </text>
+
+  
+  <rect x="444" y="13" width="8" height="26" rx="1.5" class="cursor" />
+</svg>
