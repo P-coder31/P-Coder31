@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 145" width="760" height="145">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 155" width="880" height="155">
   <defs>
     
     <mask id="type-line-1">
-      <rect x="20" y="12" width="0" height="44" fill="#ffffff">
-        <animate attributeName="width" from="0" to="490" dur="1.0s" begin="0.1s; loopCycle.begin+0.1s" fill="freeze" calcMode="discrete" />
+      <rect x="20" y="14" width="0" height="46" fill="#ffffff">
+        <animate attributeName="width" from="0" to="560" dur="1.7s" begin="0.15s; loopCycle.begin+0.15s" fill="freeze" calcMode="discrete" />
       </rect>
     </mask>
 
     
     <mask id="type-line-2">
-      <rect x="20" y="64" width="0" height="46" fill="#ffffff">
-        <animate attributeName="width" from="0" to="320" dur="0.8s" begin="1.15s; loopCycle.begin+1.15s" fill="freeze" calcMode="discrete" />
+      <rect x="20" y="70" width="0" height="48" fill="#ffffff">
+        <animate attributeName="width" from="0" to="360" dur="1.4s" begin="1.95s; loopCycle.begin+1.95s" fill="freeze" calcMode="discrete" />
       </rect>
     </mask>
   </defs>
@@ -25,47 +25,47 @@
     }
     .cursor {
       fill: #F4C430;
-      animation: blink 0.9s step-end infinite;
+      animation: blink 1s step-end infinite;
     }
     @keyframes blink {
       0%, 100% { opacity: 1; }
       50% { opacity: 0; }
     }
 
-    /* Flag builds right from the start of the loop */
+    /* Flag builds right from the start of the 7.5s loop */
     .flag-px {
       opacity: 0;
       transform-box: fill-box;
       transform-origin: center;
-      animation: flagLoop 5.2s steps(1, end) infinite;
+      animation: flagLoop 7.5s steps(1, end) infinite;
     }
     @keyframes flagLoop {
       0%        { opacity: 0; transform: scale(0.3); }
-      2%        { opacity: 1; transform: scale(1); }
-      84%       { opacity: 1; transform: scale(1); }
-      87%, 100% { opacity: 0; transform: scale(0.3); }
+      1.5%      { opacity: 1; transform: scale(1); }
+      86%       { opacity: 1; transform: scale(1); }
+      89%, 100% { opacity: 0; transform: scale(0.3); }
     }
 
-    /* Hat waits until typewriter reaches 'h' (~1.85s), then builds block-by-block */
+    /* Hat waits until typing reaches 'h' (~3.05s = 40.6% of 7.5s), then builds block-by-block */
     .hat-px {
       opacity: 0;
       transform-box: fill-box;
       transform-origin: center;
-      animation: hatLoop 5.2s steps(1, end) infinite;
+      animation: hatLoop 7.5s steps(1, end) infinite;
     }
     @keyframes hatLoop {
       0%        { opacity: 0; transform: scale(0.3); }
-      35.5%     { opacity: 0; transform: scale(0.3); }
-      37.5%     { opacity: 1; transform: scale(1); }
-      84%       { opacity: 1; transform: scale(1); }
-      87%, 100% { opacity: 0; transform: scale(0.3); }
+      40.5%     { opacity: 0; transform: scale(0.3); }
+      42.0%     { opacity: 1; transform: scale(1); }
+      86%       { opacity: 1; transform: scale(1); }
+      89%, 100% { opacity: 0; transform: scale(0.3); }
     }
 
     /* Gentle breeze wave on the Jolly Roger flag */
     .flag-wave {
       transform-box: fill-box;
       transform-origin: left center;
-      animation: wave 2.6s ease-in-out infinite;
+      animation: wave 3.0s ease-in-out infinite;
     }
     @keyframes wave {
       0%, 100% { transform: rotate(0deg) skewY(0deg); }
@@ -74,51 +74,51 @@
 
     /* Flag stagger from the very start */
     .f1  { animation-delay: 0.05s; }
-    .f2  { animation-delay: 0.12s; }
-    .f3  { animation-delay: 0.19s; }
-    .f4  { animation-delay: 0.26s; }
-    .f5  { animation-delay: 0.33s; }
-    .f6  { animation-delay: 0.40s; }
-    .f7  { animation-delay: 0.47s; }
-    .f8  { animation-delay: 0.54s; }
-    .f9  { animation-delay: 0.61s; }
-    .f10 { animation-delay: 0.68s; }
-    .f11 { animation-delay: 0.75s; }
-    .f12 { animation-delay: 0.82s; }
-    .f13 { animation-delay: 0.89s; }
-    .f14 { animation-delay: 0.96s; }
+    .f2  { animation-delay: 0.14s; }
+    .f3  { animation-delay: 0.23s; }
+    .f4  { animation-delay: 0.32s; }
+    .f5  { animation-delay: 0.41s; }
+    .f6  { animation-delay: 0.50s; }
+    .f7  { animation-delay: 0.59s; }
+    .f8  { animation-delay: 0.68s; }
+    .f9  { animation-delay: 0.77s; }
+    .f10 { animation-delay: 0.86s; }
+    .f11 { animation-delay: 0.95s; }
+    .f12 { animation-delay: 1.04s; }
+    .f13 { animation-delay: 1.13s; }
+    .f14 { animation-delay: 1.22s; }
 
-    /* Hat stagger starting when typing reaches 'h' */
+    /* Hat stagger once typing hits 'h' */
     .h1  { animation-delay: 0.00s; }
-    .h2  { animation-delay: 0.06s; }
-    .h3  { animation-delay: 0.12s; }
-    .h4  { animation-delay: 0.18s; }
-    .h5  { animation-delay: 0.24s; }
-    .h6  { animation-delay: 0.30s; }
-    .h7  { animation-delay: 0.36s; }
-    .h8  { animation-delay: 0.42s; }
-    .h9  { animation-delay: 0.48s; }
-    .h10 { animation-delay: 0.54s; }
-    .h11 { animation-delay: 0.60s; }
-    .h12 { animation-delay: 0.66s; }
+    .h2  { animation-delay: 0.08s; }
+    .h3  { animation-delay: 0.16s; }
+    .h4  { animation-delay: 0.24s; }
+    .h5  { animation-delay: 0.32s; }
+    .h6  { animation-delay: 0.40s; }
+    .h7  { animation-delay: 0.48s; }
+    .h8  { animation-delay: 0.56s; }
+    .h9  { animation-delay: 0.64s; }
+    .h10 { animation-delay: 0.72s; }
+    .h11 { animation-delay: 0.80s; }
+    .h12 { animation-delay: 0.88s; }
   </style>
 
   
   <rect x="0" y="0" width="1" height="1" fill="none">
-    <animate id="loopCycle" attributeName="x" from="0" to="0" dur="5.2s" repeatCount="indefinite" />
+    <animate id="loopCycle" attributeName="x" from="0" to="0" dur="7.5s" repeatCount="indefinite" />
   </rect>
 
   
-  <text x="28" y="44" class="mono-line" mask="url(#type-line-1)">Konnichiwa &gt;.&lt; (こんにちは)</text>
+  <text x="28" y="46" class="mono-line" mask="url(#type-line-1)">Konnichiwa &gt;.&lt; (こんにちは)</text>
 
   
-  <text x="28" y="96" class="mono-line" mask="url(#type-line-2)">I am Piyush</text>
+  <text x="28" y="102" class="mono-line" mask="url(#type-line-2)">I am Piyush</text>
 
   
-  <rect x="232" y="74" width="8" height="26" rx="1.5" class="cursor" />
+  <rect x="234" y="80" width="8" height="26" rx="1.5" class="cursor" />
 
   
-  <g transform="translate(184, 48) rotate(12, 24, 18) scale(0.5)">
+  <g transform="translate(185, 55) rotate(10, 24, 18) scale(0.5)">
     <rect class="hat-px h1" x="0" y="36" width="6" height="6" fill="#D49B1A" />
     <rect class="hat-px h1" x="6" y="36" width="6" height="6" fill="#F4C430" />
     <rect class="hat-px h2" x="12" y="36" width="6" height="6" fill="#F4C430" />
@@ -183,7 +183,7 @@
   </g>
 
   
-  <g transform="translate(620, 22) scale(0.75)">
+  <g transform="translate(740, 22) scale(0.75)">
     <rect class="flag-px f1" x="0" y="112" width="7" height="7" fill="#6b7280" />
     <rect class="flag-px f2" x="0" y="105" width="7" height="7" fill="#9ca3af" />
     <rect class="flag-px f3" x="0" y="98" width="7" height="7" fill="#d1d5db" />
