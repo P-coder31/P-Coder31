@@ -1,9 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 225" width="860" height="225">
+  <defs>
+    
+    <mask id="type-line-1">
+      <rect x="115" y="40" width="0" height="65" fill="#ffffff">
+        <animate attributeName="width" from="0" to="630" dur="1.1s" begin="0.1s; loopCycle.begin+0.1s" fill="freeze" calcMode="discrete" />
+      </rect>
+    </mask>
+
+    
+    <mask id="type-line-2">
+      <rect x="175" y="118" width="0" height="70" fill="#ffffff">
+        <animate attributeName="width" from="0" to="370" dur="0.8s" begin="1.25s; loopCycle.begin+1.25s" fill="freeze" calcMode="discrete" />
+      </rect>
+    </mask>
+  </defs>
+
   <style>
     .greeting {
       font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace;
       font-weight: 500;
-      font-size: 40px;
+      font-size: 38px;
       fill: #e2e8f0;
       letter-spacing: 2px;
     }
@@ -13,10 +29,6 @@
       font-size: 44px;
       fill: #ffffff;
       letter-spacing: 3px;
-    }
-    .jp-sub {
-      fill: #cbd5e1;
-      font-weight: 400;
     }
     .cursor {
       fill: #F4C430;
@@ -32,13 +44,13 @@
       opacity: 0;
       transform-box: fill-box;
       transform-origin: center;
-      animation: pixelLoop 4.2s steps(1, end) infinite;
+      animation: pixelLoop 5.2s steps(1, end) infinite;
     }
     @keyframes pixelLoop {
       0%        { opacity: 0; transform: scale(0.3); }
-      3%        { opacity: 1; transform: scale(1); }
-      82%       { opacity: 1; transform: scale(1); }
-      85%, 100% { opacity: 0; transform: scale(0.3); }
+      2.5%      { opacity: 1; transform: scale(1); }
+      84%       { opacity: 1; transform: scale(1); }
+      87%, 100% { opacity: 0; transform: scale(0.3); }
     }
 
     /* Gentle breeze wave on the Jolly Roger flag */
@@ -52,36 +64,41 @@
       50%      { transform: rotate(1.2deg) skewY(-1.2deg); }
     }
 
-    /* Staggered build waves */
-    .w1  { animation-delay: 0.08s; }
-    .w2  { animation-delay: 0.16s; }
-    .w3  { animation-delay: 0.24s; }
-    .w4  { animation-delay: 0.32s; }
-    .w5  { animation-delay: 0.40s; }
-    .w6  { animation-delay: 0.48s; }
-    .w7  { animation-delay: 0.56s; }
-    .w8  { animation-delay: 0.64s; }
-    .w9  { animation-delay: 0.72s; }
-    .w10 { animation-delay: 0.80s; }
-    .w11 { animation-delay: 0.88s; }
-    .w12 { animation-delay: 0.96s; }
-    .w13 { animation-delay: 1.04s; }
-    .w14 { animation-delay: 1.12s; }
+    /* Staggered build waves (starts right after name types out) */
+    .w1  { animation-delay: 1.90s; }
+    .w2  { animation-delay: 1.98s; }
+    .w3  { animation-delay: 2.06s; }
+    .w4  { animation-delay: 2.14s; }
+    .w5  { animation-delay: 2.22s; }
+    .w6  { animation-delay: 2.30s; }
+    .w7  { animation-delay: 2.38s; }
+    .w8  { animation-delay: 2.46s; }
+    .w9  { animation-delay: 2.54s; }
+    .w10 { animation-delay: 2.62s; }
+    .w11 { animation-delay: 2.70s; }
+    .w12 { animation-delay: 2.78s; }
+    .w13 { animation-delay: 2.86s; }
+    .w14 { animation-delay: 2.94s; }
   </style>
 
   
-  <text x="64" y="92" class="greeting">Konnichiwa ＞.＜! こんにちは</text>
+  <rect x="0" y="0" width="1" height="1" fill="none">
+    <animate id="loopCycle" attributeName="x" from="0" to="0" dur="5.2s" repeatCount="indefinite" />
+  </rect>
 
   
-  <text x="64" y="168" class="name-line">
-    I am Piyus<tspan id="h-anchor">h</tspan><tspan class="jp-sub"> (ピユシュ)</tspan>
+  <text x="120" y="88" class="greeting" mask="url(#type-line-1)">Konnichiwa &gt;.&lt;! (こんにちは)</text>
+
+  
+  <text x="180" y="168" class="name-line" mask="url(#type-line-2)">
+    I am Piyus<tspan id="h-anchor">h</tspan>
   </text>
 
   
-  <rect x="652" y="132" width="12" height="40" rx="2" class="cursor" />
+  <rect x="520" y="132" width="13" height="40" rx="2" class="cursor" />
 
   
-  <g transform="translate(322, 66) rotate(14, 48, 36)">
+  <g transform="translate(442, 66) rotate(14, 48, 36)">
     
     <rect class="px w1" x="0" y="36" width="6" height="6" fill="#D49B1A" />
     <rect class="px w1" x="6" y="36" width="6" height="6" fill="#F4C430" />
@@ -152,7 +169,7 @@
   </g>
 
   
-  <g transform="translate(686, 36)">
+  <g transform="translate(566, 36)">
     
     <rect class="px w1" x="0" y="136" width="8" height="8" fill="#6b7280" />
     <rect class="px w2" x="0" y="128" width="8" height="8" fill="#9ca3af" />
