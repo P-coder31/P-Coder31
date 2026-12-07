@@ -10,28 +10,23 @@
 
 <br/>
 
-<!-- 3. Your Downloaded One Piece Banner -->
+<!-- 3. One Piece Banner with P-Coder31 inside at the bottom -->
 <p align="center">
-  <img src="./assets/one-piece-banner.png" width="100%" alt="One Piece Banner"/>
+  <img src="./assets/banner-with-name.svg" width="100%" alt="One Piece Banner - P-Coder31"/>
 </p>
-
-<!-- 4. Unique Typewriter Username: P-Coder31 -->
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=52&duration=2500&pause=1200&color=F4C430&center=true&vCenter=true&width=600&height=80&lines=P-Coder31" alt="P-Coder31"/>
-</h2>
 
 <p align="center">
   <i>Setting sail towards the Grand Line of Software Engineering ⚓</i>
 </p>
 
-<!-- Fixed One Piece Crew Badge (No 404!) -->
+<!-- Fixed One Piece Crew Badge -->
 <p align="center">
   <img src="https://img.shields.io/badge/CREW-STRAW%20HAT%20PIRATES-F4C430?style=for-the-badge&labelColor=101827" alt="Straw Hat Pirates Crew"/>
 </p>
 
 ---
 
-<!-- 5. Unified One Piece Themed Tech Stack -->
+<!-- 4. Unified One Piece Themed Tech Stack -->
 <h2 align="center">🏴‍☠️ MY GRAND LINE TECH CREW ⚔️</h2>
 
 <table align="center">
@@ -43,10 +38,10 @@
     <td align="center" width="50%">
       <b>⚓ Frameworks &amp; Libraries (Shipwright)</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Next.js, React, Tailwind CSS"/><br/><br/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
+      <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
     </td>
   </tr>
   <tr>
@@ -56,33 +51,33 @@
     </td>
     <td align="center" width="50%">
       <b>🍎 AI &amp; APIs (Devil Fruits)</b><br/><br/>
-      <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white"/><br/><br/>
-      <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
-      <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API"/>
+      <img src="https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google GenAI SDK"/><br/><br/>
+      <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" alt="REST APIs"/>
+      <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI"/>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <b>🗺️ Visualization &amp; Graphics (Navigator)</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=threejs" alt="Three.js"/><br/><br/>
-      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Folium-77B829?style=for-the-badge"/>
-      <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+      <img src="https://img.shields.io/badge/Folium-77B829?style=for-the-badge" alt="Folium"/>
+      <img src="https://img.shields.io/badge/Motion-FFFFFF?style=for-the-badge&logo=framer&logoColor=black" alt="Motion"/>
     </td>
     <td align="center" width="50%">
       <b>🛠️ Testing &amp; Development (Sniper &amp; Arsenal)</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman"/><br/><br/>
-      <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge"/>
-      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge" alt="Uvicorn"/>
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- 6. Connect With Me -->
+<!-- 5. Connect With Me -->
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <p align="center">
@@ -93,7 +88,7 @@
 
 ---
 
-<!-- 7. Closing Footer matching the Top Big Typography -->
+<!-- 6. Closing Footer matching the Top Big Typography -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=42&duration=1&pause=999999&color=E2E8F0&center=true&vCenter=true&width=820&height=75&lines=Sayonara!+(%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89)" alt="Sayonara! (さようなら)"/>
 </p>
